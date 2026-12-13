@@ -347,3 +347,16 @@ html.js [data-in].in { opacity: 1; transform: none; }
   .plain .sheet { margin-left: 0; }
   .plain h1 { margin-top: 72px; }
 }
+
+/* worldwide lists (13 Dec 2026): names by region under the lead, one block of rows per region, four-column table */
+.intro .regions { margin-top: 32px; max-width: 92ch; }
+.intro .regions strong { font-weight: 500; }
+.glance.region + .glance.region { padding-top: 96px; }
+@media (max-width: 900px) { .glance.region + .glance.region { padding-top: 56px; } .ataglance tr.grp th { padding: 32px 0 8px; } }
+@media (min-width: 901px) {   /* column widths only where the table is a table; on phones each row is a block */
+  .ataglance.world tbody th { width: 19%; }
+  .ataglance.world tbody td:nth-child(2) { width: 15%; white-space: normal; }
+  .ataglance.world tbody td:nth-child(3) { width: 27%; }
+}
+.ataglance tr.grp th { width: auto; padding: 44px 0 12px; border-top: 0; color: var(--soft); font-size: var(--step-small); font-weight: 500; }
+.ataglance tbody tr.grp:first-child th { padding-top: 8px; }
